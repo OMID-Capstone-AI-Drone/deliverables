@@ -286,7 +286,7 @@ The Fall Design Presentation covers our project purpose, team, abstract, simplif
 * Third-party software licenses and dataset attributions: See [NOTICE.md](NOTICE.md).
 
 ### Meeting Notes
-* Weekly team syncs and advisor review sessions are logged in `Meeting_Notes/`
+* Weekly team syncs and advisor review sessions are logged in [Meeting_Notes/](https://github.com/OMID-Capstone-AI-Drone/deliverables/tree/main/Meeting_Notes)
 * Team availability schedule: [team_availability.png](team_availability.png).
 
 ### Evidence of 45 Hours of Effort per Member
