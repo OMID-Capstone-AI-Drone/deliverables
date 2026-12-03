@@ -1,5 +1,3 @@
-One entry per week for Weeks 1 to 14, each giving what you worked on, the decisions you made, the hours it took, and what was blocking you. Close with a total-hours line and a summary paragraph, and label any entry you reconstructed after the fact.
-
 # Week 1:
 (reconstructed after the fact)
 What I worked on / decisions made:
